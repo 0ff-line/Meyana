@@ -15,6 +15,7 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<script>try{if(window.top!==window.self){window.top.location.replace(window.location.href);}}catch(e){}</script>
 <title>Meyana — engineering notebook from Rabat</title>
 <meta name="description" content="Meyana — an engineering student's working notebook from Rabat: a 2-axis gimbal TIPE comparing a hand-tuned PID against a reinforcement-learning controller, plus build logs and control-theory notes.">
 <meta name="author" content="Meyana">
@@ -6800,7 +6801,6 @@ html[dir="rtl"] .subscribe-form input[type="email"] { border-right: 1px solid va
       get user() { return currentUser; },
       open: openModal, openSettings: openSettings,
     };
-    console.log('[Meyana] auth ready · mode:', DEMO ? 'DEMO (local only)' : 'Supabase (live)');
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
@@ -7005,6 +7005,7 @@ html[dir="rtl"] .subscribe-form input[type="email"] { border-right: 1px solid va
     var viewData = {};            // key -> {count, is_public, __dv}
 
     function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+    function safeUrl(u) { u = String(u == null ? '' : u).trim(); return /^https?:\/\//i.test(u) ? u : ''; }
     function chipHtml(chips) {
       return String(chips || '').split(',').map(function (t) { return t.trim(); }).filter(Boolean)
         .map(function (t, i) { return '<span class="tag' + (i === 0 ? ' is-accent' : '') + '">' + esc(t) + '</span>'; }).join('');
@@ -7077,7 +7078,8 @@ html[dir="rtl"] .subscribe-form input[type="email"] { border-right: 1px solid va
       var title = (p.title_accent ? '<span class="accent">' + esc(p.title_accent) + '</span>' : '') + esc(p.title_rest || '');
       var plot = asObj(p.plot);
       var extra = '';
-      if (p.pdf_url) extra += '<a class="proj-link" href="' + esc(p.pdf_url) + '" target="_blank" rel="noopener">PDF report \u2197</a>';
+      var pdfUrl = safeUrl(p.pdf_url);
+      if (pdfUrl) extra += '<a class="proj-link" href="' + esc(pdfUrl) + '" target="_blank" rel="noopener">PDF report \u2197</a>';
       if (plot) extra += '<button type="button" class="proj-link proj-plot" data-plot>Results \u25b8</button>';
       extra += '<button type="button" class="proj-link proj-details" data-details>details \u25b8</button>';
       art.innerHTML =
@@ -7296,6 +7298,7 @@ html[dir="rtl"] .subscribe-form input[type="email"] { border-right: 1px solid va
     function ensurePlotModal() {
       if (plotModal) return plotModal;
       var o = document.createElement('div'); o.className = 'mplot-overlay'; o.id = 'mplot-overlay'; o.setAttribute('aria-hidden', 'true');
+      o.setAttribute('role', 'dialog'); o.setAttribute('aria-modal', 'true'); o.setAttribute('aria-labelledby', 'mplot-title');
       o.innerHTML = '<div class="mplot-panel"><button type="button" class="mplot-close" aria-label="Close">\u00d7</button><div class="mplot-eyebrow">project results</div><h2 class="mplot-title" id="mplot-title">Results</h2><div class="mplot-controls" id="mplot-controls"></div><div class="mplot-body" id="mplot-body"></div><div class="mplot-note" id="mplot-note"></div></div>';
       document.body.appendChild(o);
       o.querySelector('.mplot-close').addEventListener('click', closePlot);
@@ -7324,6 +7327,7 @@ html[dir="rtl"] .subscribe-form input[type="email"] { border-right: 1px solid va
         plotChart = null; recompute();
       } else { plotChart = window.MeyanaPlot.makeChart(body, { series: s.series || [], xlabel: s.xlabel, ylabel: s.ylabel }); }
       plotModal.classList.add('is-open'); plotModal.setAttribute('aria-hidden', 'false'); document.body.style.overflow = 'hidden';
+      try { plotModal.querySelector('.mplot-close').focus(); } catch (e) { }
     }
 
     // ---------- styles ----------
@@ -7908,6 +7912,7 @@ html[dir="rtl"] .subscribe-form input[type="email"] { border-right: 1px solid va
     function ensurePD() {
       if (pd) return pd;
       var o = document.createElement('div'); o.className = 'pd-overlay'; o.id = 'pd-overlay'; o.setAttribute('aria-hidden', 'true');
+      o.setAttribute('role', 'dialog'); o.setAttribute('aria-modal', 'true'); o.setAttribute('aria-labelledby', 'pd-title');
       o.innerHTML = '<div class="pd-panel"><button type="button" class="pd-close" aria-label="Close">\u00d7</button>' +
         '<div class="pd-eyebrow">project \u00b7 details</div><h2 class="pd-title" id="pd-title">Project</h2>' +
         '<div class="pd-body" id="pd-body"></div></div>';
@@ -7928,6 +7933,7 @@ html[dir="rtl"] .subscribe-form input[type="email"] { border-right: 1px solid va
       pd.body.dataset.pdKey = key;
       if (editMode) { makeEditable(pd.body, function () { return 'proj::' + key + '::page'; }); pd.body.__last = pd.body.innerHTML; }
       pd.overlay.classList.add('is-open'); pd.overlay.setAttribute('aria-hidden', 'false'); document.body.style.overflow = 'hidden';
+      if (!editMode) { try { pd.overlay.querySelector('.pd-close').focus(); } catch (e) { } }
     }
 
     // ---- formatting toolbar (execCommand on the focused editable) ----
