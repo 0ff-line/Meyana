@@ -3467,7 +3467,7 @@ html[dir="rtl"] .subscribe-form input[type="email"] { border-right: 1px solid va
         <aside class="hero-side">
           <dl>
             <dt data-i18n="side_discipline_k">discipline</dt>
-            <dd data-i18n="side_discipline_v">mechanical engineering · controls · applied AI</dd>
+            <dd data-i18n="side_discipline_v">mechanical engineering · EMI</dd>
             <dt data-i18n="side_based_k">based</dt>
             <dd data-i18n="side_based_v">Rabat, Morocco</dd>
             <dt data-i18n="side_workshop_k">workshop</dt>
@@ -3481,7 +3481,7 @@ html[dir="rtl"] .subscribe-form input[type="email"] { border-right: 1px solid va
               </span>
             </dd>
           </dl>
-          <p class="now"><strong data-i18n="now_label">Currently:</strong> <span data-i18n="now_text">closing out the gimbal study (PID vs. RL), and starting a small FOC motor driver board for the next quadruped revision.</span></p>
+          <p class="now"><strong data-i18n="now_label">Currently:</strong> <span data-i18n="now_text">mechanical engineering at EMI; TIPE gimbal project: PID vs. reinforcement learning.</span></p>
         </aside>
       </div>
     </section>
@@ -3947,8 +3947,8 @@ html[dir="rtl"] .subscribe-form input[type="email"] { border-right: 1px solid va
       <section id="about" class="about">
         <div>
           <div class="eyebrow" style="color:oklch(0.7 0.01 240)"><span data-i18n="about_eyebrow">About</span></div>
-          <h2 data-i18n="about_h2">I'm a mechanical engineer based in <span class="accent">Rabat,</span> working at the seam between mechanics, control, and applied AI.</h2>
-          <p class="lede" data-i18n="about_lede">Trained as a mechanical engineer, drifted into firmware, then into learned control. Meyana is where I publish the things I build — open hardware, write-ups, and small comparative studies like the gimbal.</p>
+          <h2 data-i18n="about_h2">I’m a mechanical engineering student at <span class="accent">EMI, Rabat,</span> working between mechanics, control and applied AI.</h2>
+          <p class="lede" data-i18n="about_lede">After the MP preparatory classes, I joined EMI in mechanical engineering. Meyana is where I publish what I build, starting with my gimbal project.</p>
           <p class="byline" style="font-family:var(--mono);font-size:12px;color:var(--ink-3);letter-spacing:.05em;margin:16px 0 0;">El&nbsp;Ansari&nbsp;Aymane · prépa&nbsp;MP · Rabat</p>
         </div>
         <div class="side">
@@ -4030,32 +4030,10 @@ html[dir="rtl"] .subscribe-form input[type="email"] { border-right: 1px solid va
     <aside class="rail">
 
       <div class="rail-block">
-        <h5 data-i18n="rail_now">Currently on the bench</h5>
-        <div class="rail-list">
-          <div class="row"><a href="#projects" data-rail-jump="atlas-gimbal" data-i18n="now_1_k">Atlas Gimbal v0.7</a><span class="v" data-i18n="now_1_v">closing — jun</span></div>
-          <div class="row"><a href="#projects" data-i18n="now_2_k">Sahel quadruped — gait #3</a><span class="v" data-i18n="now_2_v">training</span></div>
-          <div class="row"><a href="#projects" data-i18n="now_3_k">FOC board rev C</a><span class="v" data-i18n="now_3_v">awaiting fab</span></div>
-          <div class="row"><a href="#projects" data-i18n="now_4_k">Foundry vision — v2</a><span class="v" data-i18n="now_4_v">field test</span></div>
-        </div>
-      </div>
-
-      <div class="rail-block">
-        <h5 data-i18n="rail_log">Workshop log</h5>
-        <div class="uptime">
-          <span class="k" data-i18n="log_1_k">commits this wk</span><span>54</span>
-          <span class="k" data-i18n="log_2_k">solder joints</span><span>~ 320</span>
-          <span class="k" data-i18n="log_3_k">prints in queue</span><span>4</span>
-          <span class="bar"><span class="fill"></span></span>
-        </div>
-      </div>
-
-      <div class="rail-block">
         <h5 data-i18n="rail_colophon">Colophon</h5>
         <div class="rail-list">
           <div class="row"><span data-i18n="colo_1_k">type</span><span class="v">Fraunces · IBM Plex · Cairo</span></div>
           <div class="row"><span data-i18n="colo_2_k">built with</span><span class="v" data-i18n="colo_2_v">hand-written HTML</span></div>
-          <div class="row"><span data-i18n="colo_3_k">hosted on</span><span class="v" data-i18n="colo_3_v">a single VPS · Casablanca</span></div>
-          <div class="row"><span data-i18n="colo_4_k">last deploy</span><span class="v">2026-05-19 · 14:22 UTC</span></div>
         </div>
       </div>
 
@@ -4462,7 +4440,7 @@ html[dir="rtl"] .subscribe-form input[type="email"] { border-right: 1px solid va
       <button type="button" class="feed-close" id="feed-close" aria-label="Close">×</button>
       <div class="feed-head">
         <h2>Build log · all entries</h2>
-        <div class="meta">12 entries · last 14 days · manually curated</div>
+        <div class="meta">8 entries · manually curated</div>
       </div>
       <div class="feed-list" id="feed-list">
         <!-- entries injected by JS — current visible six + 6 archived -->
@@ -4477,9 +4455,6 @@ html[dir="rtl"] .subscribe-form input[type="email"] { border-right: 1px solid va
       <div class="eyebrow" id="info-eyebrow">eyebrow</div>
       <h2 id="info-title">Title</h2>
       <div id="info-body"></div>
-      <div class="placeholder-note" id="info-placeholder">
-        <strong>Placeholder:</strong> mock detail page. Replace the body content later with real prose, diagrams, or photos.
-      </div>
     </div>
   </div>
 
@@ -4514,14 +4489,8 @@ html[dir="rtl"] .subscribe-form input[type="email"] { border-right: 1px solid va
         <span class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"></circle><circle cx="9" cy="13" r="0.9" fill="currentColor" stroke="none"></circle><circle cx="15" cy="13" r="0.9" fill="currentColor" stroke="none"></circle><path d="M8 16c1 1 2.5 1.5 4 1.5S15 17 16 16" stroke-linecap="round" fill="none"></path><circle cx="19" cy="6" r="1.6"></circle><path d="M12 5l5 0.6" stroke-linecap="round"></path></svg></span>
         <span class="body"><span data-i18n="pop_reddit">Join the Reddit community</span><small>r/Meyana</small></span>
       </a>
-      <a class="opt" href="#">
-        <span class="icon"><svg viewBox="0 0 24 24"><path d="M12 2a8 8 0 0 0-7.6 10.5L3 21l8.5-1.4A8 8 0 1 0 12 2z" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
-        <span class="body"><span data-i18n="pop_chat">Quick chat on Signal</span><small data-i18n="pop_chat_sub">@meyana.01 · encrypted</small></span>
-      </a>
-      <a class="opt" href="#">
-        <span class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" stroke-linecap="round"></path></svg></span>
-        <span class="body"><span data-i18n="pop_lang">Reply in ع · fr · en</span><small data-i18n="pop_lang_sub">pick whichever feels right</small></span>
-      </a>
+      
+      
     </div>
     <div class="pop-foot">
       <span data-i18n="pop_foot_l">Rabat · GMT+1</span>
@@ -4621,7 +4590,7 @@ html[dir="rtl"] .subscribe-form input[type="email"] { border-right: 1px solid va
         hero_sub: "Meyana is the working notebook of an MP student in Rabat — the mechanics, control theory, and machine-learning experiments I build and break on the way to engineering school. Everything here is something I made or measured myself.",
 
         side_discipline_k: "studying",
-        side_discipline_v: "CPGE · MP (maths–physique) → engineering school",
+        side_discipline_v: "mechanical engineering · EMI",
         side_based_k: "based",
         side_based_v: "Rabat, Morocco",
         side_workshop_k: "focus",
@@ -4629,7 +4598,7 @@ html[dir="rtl"] .subscribe-form input[type="email"] { border-right: 1px solid va
         side_languages_k: "languages",
         side_contact_k: "contact",
         now_label: "Currently:",
-        now_text: "finishing my TIPE — comparing a hand-tuned PID and a PPO reinforcement-learning controller on a 2-axis gimbal.",
+        now_text: "mechanical engineering at EMI; TIPE gimbal project: PID vs. reinforcement learning.",
 
         featured_eyebrow: "Featured · TIPE",
         featured_h2: 'Atlas Gimbal — a 2-axis stabilizer where <span class="accent">PID, a learned net, and online adaptation</span> share one loop.',
@@ -4693,8 +4662,8 @@ html[dir="rtl"] .subscribe-form input[type="email"] { border-right: 1px solid va
         stack_ctrl: "Control & RL", stack_ai: "Methods",
 
         about_eyebrow: "About",
-        about_h2: 'I\'m a prépa student in Rabat, on my way into <span class="accent">engineering school</span> — working where mechanics, control, and machine learning overlap.',
-        about_lede: "I started in maths and physics, got pulled into control theory through my TIPE, and then into reinforcement learning when classical PID stopped being the whole story. Meyana is where I keep what I build and the notes I take while learning — in the open, mistakes included.",
+        about_h2: 'I\'m a mechanical engineering student at <span class="accent">EMI, Rabat,</span> working between mechanics, control and applied AI.',
+        about_lede: "After the MP preparatory classes, I joined EMI in mechanical engineering. Meyana is where I publish what I build, starting with my gimbal project.",
         about_langs_h: "languages", about_langs_lvl: "— fluent",
         about_avail_h: "looking for",
         avail_1_k: "summer internships", avail_1_v: "control · robotics · ML",
@@ -4753,7 +4722,7 @@ html[dir="rtl"] .subscribe-form input[type="email"] { border-right: 1px solid va
         hero_sub: "Meyana est le carnet de travail d'un étudiant en MP à Rabat — les expériences de mécanique, de théorie du contrôle et d'apprentissage automatique que je construis et que je casse en route vers l'école d'ingénieurs. Tout ici est quelque chose que j'ai fait ou mesuré moi-même.",
 
         side_discipline_k: "filière",
-        side_discipline_v: "CPGE · MP (maths–physique) → école d'ingénieurs",
+        side_discipline_v: "génie mécanique · EMI",
         side_based_k: "basé",
         side_based_v: "Rabat, Maroc",
         side_workshop_k: "domaine",
@@ -4761,7 +4730,7 @@ html[dir="rtl"] .subscribe-form input[type="email"] { border-right: 1px solid va
         side_languages_k: "langues",
         side_contact_k: "contact",
         now_label: "En ce moment :",
-        now_text: "je termine mon TIPE — comparaison d'un PID réglé à la main et d'un contrôleur par apprentissage par renforcement (PPO) sur un cardan 2 axes.",
+        now_text: "génie mécanique à l'EMI ; projet TIPE gimbal : PID contre apprentissage par renforcement.",
 
         featured_eyebrow: "Présentée · TIPE",
         featured_h2: 'Atlas Gimbal — un stabilisateur 2 axes où <span class="accent">PID, réseau appris et adaptation en ligne</span> partagent une seule boucle.',
@@ -4825,8 +4794,8 @@ html[dir="rtl"] .subscribe-form input[type="email"] { border-right: 1px solid va
         stack_ctrl: "Contrôle & RL", stack_ai: "Méthodes",
 
         about_eyebrow: "À propos",
-        about_h2: 'Je suis étudiant en prépa à <span class="accent">Rabat,</span> en route vers l\'école d\'ingénieurs — à l\'intersection de la mécanique, du contrôle et de l\'apprentissage automatique.',
-        about_lede: "J'ai commencé en maths et physique, j'ai été happé par la théorie du contrôle à travers mon TIPE, puis par l'apprentissage par renforcement quand le PID classique a cessé de tout expliquer. Meyana est l'endroit où je garde ce que je construis et les notes que je prends en apprenant — à découvert, erreurs comprises.",
+        about_h2: 'Je suis élève-ingénieur en génie mécanique à <span class="accent">l\'EMI, Rabat,</span> entre mécanique, commande et IA appliquée.',
+        about_lede: "Après les classes préparatoires MP, j'ai intégré l'EMI en génie mécanique. Meyana est l'endroit où je publie ce que je construis, à commencer par mon projet de gimbal.",
         about_langs_h: "langues", about_langs_lvl: "— courant",
         about_avail_h: "je cherche",
         avail_1_k: "stages d'été", avail_1_v: "contrôle · robotique · ML",
@@ -4885,7 +4854,7 @@ html[dir="rtl"] .subscribe-form input[type="email"] { border-right: 1px solid va
         hero_sub: "Meyana هو دفتر العمل لطالب في السنة التحضيرية MP بالرباط — تجارب في الميكانيك ونظرية التحكّم وتعلّم الآلة أبنيها وأكسرها في طريقي نحو مدرسة المهندسين. كلّ ما هنا صنعته أو قِسته بنفسي.",
 
         side_discipline_k: "الدراسة",
-        side_discipline_v: "CPGE · MP (رياضيات–فيزياء) ← مدرسة المهندسين",
+        side_discipline_v: "الهندسة الميكانيكية · EMI",
         side_based_k: "المقرّ",
         side_based_v: "الرباط، المغرب",
         side_workshop_k: "التركيز",
@@ -4893,7 +4862,7 @@ html[dir="rtl"] .subscribe-form input[type="email"] { border-right: 1px solid va
         side_languages_k: "اللغات",
         side_contact_k: "للتواصل",
         now_label: "حالياً:",
-        now_text: "أُنهي مشروع TIPE — مقارنة بين PID مضبوط يدويًا ومتحكّم بالتعلّم المعزّز (PPO) على مثبّت ذي محورَين.",
+        now_text: "الهندسة الميكانيكية في EMI؛ مشروع TIPE للمثبّت: PID مقابل التعلّم المعزّز.",
 
         featured_eyebrow: "مميّزة · TIPE",
         featured_h2: 'أطلس جيمبال — مثبّت بمحوَرَين حيث يتقاسم <span class="accent">PID وشبكة مُتعلَّمة وتكيّف لحظي</span> حلقة تحكّم واحدة.',
@@ -4957,8 +4926,8 @@ html[dir="rtl"] .subscribe-form input[type="email"] { border-right: 1px solid va
         stack_ctrl: "التحكّم والتعلّم المعزّز", stack_ai: "الطرائق",
 
         about_eyebrow: "نبذة",
-        about_h2: 'أنا طالب في القسم التحضيري بالرباط، في طريقي إلى <span class="accent">مدرسة المهندسين</span> — أشتغل حيث تتقاطع الميكانيك والتحكّم وتعلّم الآلة.',
-        about_lede: "بدأت بالرياضيات والفيزياء، ثم جذبتني نظرية التحكّم عبر مشروع TIPE، وبعدها التعلّم المعزّز حين لم يعد PID الكلاسيكي يكفي لشرح كلّ شيء. Meyana هو المكان الذي أحفظ فيه ما أبنيه والملاحظات التي أدوّنها وأنا أتعلّم — في العلن، بأخطائه.",
+        about_h2: 'أنا طالب في الهندسة الميكانيكية في <span class="accent">EMI بالرباط،</span> أعمل بين الميكانيك والتحكّم والذكاء الاصطناعي التطبيقي.',
+        about_lede: "بعد الأقسام التحضيرية MP، التحقت بـ EMI في الهندسة الميكانيكية. في Meyana أنشر ما أبنيه، بدءًا بمشروع المثبّت.",
         about_langs_h: "اللغات", about_langs_lvl: "— بطلاقة",
         about_avail_h: "أبحث عن",
         avail_1_k: "تدريب صيفي", avail_1_v: "تحكّم · روبوتيك · ML",
@@ -5699,149 +5668,8 @@ html[dir="rtl"] .subscribe-form input[type="email"] { border-right: 1px solid va
     const infoEyebrow  = document.getElementById('info-eyebrow');
     const infoTitle    = document.getElementById('info-title');
     const infoBody     = document.getElementById('info-body');
-    const infoPlace    = document.getElementById('info-placeholder');
 
-    const INFO = {
-      // ---------- projects (mocks for non-gimbal cards) ----------
-      'project-sahel': {
-        eyebrow: 'project № 02 · ongoing',
-        title: 'Sahel — <span class="accent">quadruped</span> balancing controller',
-        body: `
-          <p>A 4-leg robot prototype with whole-body MPC running on a Jetson Orin Nano. Designed as a teaching rig + a research platform for sim-to-real transfer of recovery policies.</p>
-          <p><strong>Hardware:</strong> 12 BLDC actuators (one per joint), 6-DoF IMU on the trunk, optical encoders on each joint. Power runs from a 6S LiPo through a custom distribution PCB.</p>
-          <p><strong>Software:</strong> Recovery policies trained in IsaacGym (~ 2400 episodes, 48 h on a single RTX 4070). MPC ran at 100 Hz, controller at 1 kHz.</p>
-          <p><strong>Current state:</strong> Learning to walk on the workshop tiles. Walking gait stable at 0.6 m/s indoors. Outdoor tests scheduled for the summer.</p>
-        `
-      },
-      'project-foc': {
-        eyebrow: 'project № 03 · 2025',
-        title: '<span class="accent">FOC driver board</span> for small BLDC motors',
-        body: `
-          <p>A 4-layer custom PCB designed in KiCad, SimpleFOC-compatible firmware on STM32G4. Encoder input + low-side current sensing on-board. Used in the gimbal and the quadruped hip joints.</p>
-          <p><strong>Specs:</strong> 6S–12S input, 30 A continuous per phase, integrated AS5048A absolute encoder reader, CAN-FD + USB CDC interfaces.</p>
-          <p><strong>BOM cost:</strong> ~ 220 MAD (≈ 20 €) in single-piece quantities from JLC + LCSC.</p>
-          <p><strong>Open hardware:</strong> KiCad files and firmware will be published on GitHub once rev C is validated.</p>
-        `
-      },
-      'project-arm': {
-        eyebrow: 'project № 04 · 2024',
-        title: '6-DoF arm with <span class="accent">vision-guided</span> pick-and-place',
-        body: `
-          <p>A recycled industrial arm (ex-Mitsubishi 50-class) retrofitted with ROS 2 and a small YOLOv8 head running on a Coral USB TPU. Designed for sorting mixed fasteners on a foundry conveyor.</p>
-          <p><strong>Performance:</strong> ~ 14 picks/minute on mixed bolts (M4 to M12). Recognition false-positive rate: 1.3 %.</p>
-          <p><strong>Stack:</strong> ROS 2 Humble + MoveIt2 for motion planning, YOLOv8-nano on Coral for vision, a small Flask dashboard for operator monitoring.</p>
-        `
-      },
-      'project-vision': {
-        eyebrow: 'project № 05 · 2024',
-        title: 'Defect detection for <span class="accent">sand-cast parts</span>',
-        body: `
-          <p>A lightweight CNN running on a USB camera positioned above a foundry conveyor in Casablanca. Replaces a manual visual inspection step that previously had ~ 8 % false-positive rate.</p>
-          <p><strong>Architecture:</strong> EfficientNet-B0 backbone, custom head with two binary outputs (defect / no defect, and defect type). Trained on 4 200 annotated images.</p>
-          <p><strong>Deployment:</strong> Raspberry Pi 4 + Coral TPU. Inference at 32 FPS, well above the conveyor's effective throughput.</p>
-        `
-      },
-      'project-lqr': {
-        eyebrow: 'project № 06 · 2024',
-        title: 'Self-balancing two-wheel robot — <span class="accent">LQR</span> study',
-        body: `
-          <p>A teaching rig built for university workshops in Rabat. Same plant runs under three controllers — pole-placement, LQR, and a small MPC — so students can compare them on the same hardware.</p>
-          <p><strong>Plant:</strong> ~ 0.4 m height, 0.6 kg, two N20 motors with encoders, MPU-6050 IMU. ESP32 firmware.</p>
-          <p><strong>Pedagogy:</strong> Workshop kit comes with a printed lab notebook (32 pages) and a Python notebook for the simulation comparisons.</p>
-        `
-      },
-      'project-cnc': {
-        eyebrow: 'project № 07 · 2023',
-        title: 'CNC <span class="accent">tool-path optimiser</span>',
-        body: `
-          <p>A small Python tool that rewrites G-code to minimise spindle reversals on a 3-axis router. Reduced one production fixture run from 41 minutes to 27 minutes (-34 %).</p>
-          <p><strong>Method:</strong> Build a directed graph of cut segments, solve a 2-opt-style heuristic for tour length minimisation, re-emit G-code with the optimised order.</p>
-          <p><strong>Constraint:</strong> Respects rapid-positioning safety (no clamp interference) and tool-change ordering.</p>
-        `
-      },
-      'project-probe': {
-        eyebrow: 'project № 08 · 2023',
-        title: 'Open <span class="accent">thermocouple amplifier</span> — Atlas-Probe',
-        body: `
-          <p>A drift-corrected K-type thermocouple probe board for furnaces and roasters. Used in production by a small coffee roastery in Salé; 12 boards shipped to date.</p>
-          <p><strong>Specs:</strong> ±0.4 °C drift over 6 h continuous operation, 0.1 °C resolution, 100 Hz sample rate, USB-C output.</p>
-          <p><strong>Hardware:</strong> MAX31856 amplifier + on-board cold-junction compensation + a small STM32F0 for serial interface. Schematics on GitHub.</p>
-        `
-      },
-
-      // ---------- guides (full outlines) ----------
-      'guide-sim': {
-        eyebrow: 'guide · phase 01 · ~ 25 pages',
-        title: 'Building the <span class="accent">gimbal simulator</span> end-to-end',
-        body: `
-          <p>A self-contained guide for building a 2-axis gimbal simulator from scratch in Python, before touching any hardware.</p>
-          <h3 style="font-family:var(--serif);font-weight:500;margin:18px 0 6px;font-size:18px;">Sections</h3>
-          <p style="font-family:var(--mono);font-size:13px;color:var(--ink-2);line-height:1.7;">
-            1 · Installing Python 3.11 + a clean virtualenv<br />
-            2 · A first toy pendulum simulator (50 lines)<br />
-            3 · The 2ⁿᵈ-order plant with saturation, dry friction, and delay<br />
-            4 · A gymnasium env that wraps it all<br />
-            5 · A PID baseline you can compare against<br />
-            6 · Running headless training overnight on CPU<br />
-            7 · FFT analysis &amp; Welch's t-test for the comparison
-          </p>
-          <p style="margin-top:14px;">~ 800 lines of Python total. Targets engineers who want to validate the full pipeline before spending 380 MAD on hardware.</p>
-        `
-      },
-      'guide-train': {
-        eyebrow: 'guide · phase 02 · 9 min video + text',
-        title: 'Training PPO under <span class="accent">domain randomization</span>',
-        body: `
-          <p>Hyperparameter cheat-sheet for training a PPO agent that survives sim-to-real transfer.</p>
-          <p><strong>What's in this guide:</strong> the env-wrapping pattern, what to randomize (and what to leave alone), an honest look at ε = 0.2 vs 0.1, the learning-rate / clip interaction, and how to read tensorboard without lying to yourself.</p>
-          <p><strong>What's not:</strong> setting up GPUs — the gimbal trains fine on CPU in ~ 6 hours. If you need GPU, the guide isn't for you yet.</p>
-        `
-      },
-      'guide-hw': {
-        eyebrow: 'guide · phase 03 · 15 min video + text',
-        title: 'The 380-MAD bench — <span class="accent">parts list &amp; wiring</span>',
-        body: `
-          <p>Complete bill of materials and wiring diagram for the gimbal test bench: ESP32 + Storm32 + MPU-6050 + INA226 + LM2596S regulator + breadboard + DC supply. Total cost ≈ 380 MAD (35 €).</p>
-          <p><strong>Includes:</strong> SKU codes for AliExpress + LCSC, the wiring drawing in Inkscape SVG, a list of the 6 mistakes I made during assembly (so you don't), and a multimeter check-list before powering up.</p>
-        `
-      },
-      'guide-sim2real': {
-        eyebrow: 'guide · phase 04 · 11 min video + text',
-        title: 'Exporting the <span class="accent">residual net</span> to plain C++',
-        body: `
-          <p>From a trained PPO residual (10→32→32→2, ~1300 params) to a hand-written ~50-line forward pass in C++, frozen in flash on the ESP32 — about 250 µs per evaluation inside the 5 ms control cycle.</p>
-          <p><strong>Why frozen, not online:</strong> the heavy net never changes on-device; only the bounded per-axis bias adapts. That keeps the system provably stable while still tracking slow drift.</p>
-        `
-      },
-
-      'github': {
-        eyebrow: 'social · github',
-        title: 'GitHub — <span class="accent">@meyana</span>',
-        body: `
-          <p>Open-source repos: the gimbal simulator + training scripts, the FOC driver board (KiCad), the SQLite migration runner, the open thermocouple amp schematics.</p>
-          <p>This is a placeholder modal — <strong>real link goes here</strong>: <code>github.com/meyana</code> (replace once the org is set up).</p>
-        `
-      },
-      'linkedin': {
-        eyebrow: 'social · linkedin',
-        title: 'LinkedIn — <span class="accent">/in/meyana</span>',
-        body: `
-          <p>Professional profile for consulting inquiries. Open to short engagements in mechanical / mechatronics / applied AI starting September 2026.</p>
-          <p>Replace with the real LinkedIn URL.</p>
-        `
-      },
-      'rss': {
-        eyebrow: 'rss · /feed.xml',
-        title: 'RSS feed',
-        body: `
-          <p>The site publishes both the newsletter and the build log via RSS. Paste this URL into your reader of choice:</p>
-          <p style="font-family:var(--mono);font-size:14px;background:var(--paper-2);border:1px solid var(--rule);padding:10px 14px;">
-            https://meyana.com/feed.xml
-          </p>
-          <p>Plain feed (no tracking, no ads). Updated within 5 minutes of a new post.</p>
-        `
-      },
-    };
+    const INFO = {};
 
     function openInfo(key) {
       const data = INFO[key];
@@ -5849,7 +5677,6 @@ html[dir="rtl"] .subscribe-form input[type="email"] { border-right: 1px solid va
       infoEyebrow.textContent = data.eyebrow || 'detail';
       infoTitle.innerHTML = data.title || 'Untitled';
       infoBody.innerHTML  = data.body || '';
-      infoPlace.innerHTML = '<strong>Placeholder:</strong> ' + (data.placeholder || 'mock detail page. Replace the body content later with real prose, diagrams, or photos.');
       infoOverlay.classList.add('is-open');
       infoOverlay.setAttribute('aria-hidden', 'false');
       document.body.style.overflow = 'hidden';
